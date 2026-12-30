@@ -1,4 +1,5 @@
 FileSure AI Company Search
+
 A Python-based company search application designed to provide accurate, efficient, and reliable company information retrieval through a user-friendly interface.
 
 The application helps users discover company records even when their queries contain spelling errors, abbreviations, incomplete names, or former company names. It uses the supplied dataset of 600 fictional Indian companies.
@@ -95,4 +96,3 @@ The current implementation is intentionally scoped to the supplied dataset. Appr
 Deployment:
 The application can be hosted on Streamlit Community Cloud using the public GitHub repository, the main branch, and app.py as the entry point.
 
-Data NotiThe dataset consists of fictional company records supplied for the FileSure assignment. It is not connected to live MCA company records.
