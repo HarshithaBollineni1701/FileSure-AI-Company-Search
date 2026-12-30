@@ -88,7 +88,7 @@ Install the dependencies and start the app:
 pip install -r requirements.txt
 streamlit run app.py
 
-Live Demo: http://localhost:8501.
+Live Demo: [http://localhost:8501.](https://harshithabollineni1701-filesure-ai-company-search-app-674bfv.streamlit.app/?utm_source=chatgpt.com)
 
 Testing:
 
